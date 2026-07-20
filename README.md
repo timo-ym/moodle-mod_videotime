@@ -1,53 +1,62 @@
-# Video Time #
+# **Video Time for Moodle (mod\_videotime)**
 
-The Video Time product family is a set of plugins to integrate Vimeo videos into moodle. The base activity is free to use and makes embedding videos into moodle super easy. The pro add-on provides a lot of features like tracking, resume, in-activity, app support, privacy support, next activity and many more. Business connects moodle to Vimeo, allowing the teacher to simply choose the video from within moodle.
+**Video Time** is a modern activity module for Moodle designed to embed and manage video content cleanly within course layouts. The free version provides high-performance media embedding (including YouTube and Vimeo) and standard activity completion criteria across core Moodle themes.
 
-Read more about the Video Time Product Family here: <a href="http://bdecent.de/videotime">http://bdecent.de/videotime</a>.
+## **📖 Help Center & Documentation**
 
-We are constantly improving the plugin, so stay tuned for upcoming versions. You can see what we’re working on and add feature requests in our public roadmap on <a href="https://bdecent.de/video-time-roadmap/">https://bdecent.de/video-time-roadmap/</a>.
+For step-by-step user guides, configuration options, and usage walkthroughs, please visit the official documentation hub:
 
-# Installation #
+> * 👉 **[ Video Time Documentation](https://intercom.help/bdecent/en/collections/12188418-video-time)**
 
-You can find the documentation here: <a href="https://docs.moodle.org/en/VideoTime">https://docs.moodle.org/en/VideoTime</a>
+We are constantly improving the plugin. You can track what we’re working on or submit your own feature requests via our **[Public Product Roadmap](https://bdecent.io/mod/url/view.php?id=222904)**.
 
-# License #
+## **🚀 Technical Requirements & Compatibility**
 
-2021 bdecent gmbh <https://bdecent.de>
+> * **Supported Moodle Versions:** Moodle 4.5, 5.0, 5.1, and 5.2  
+> * **PHP Environment:** PHP 8.1+ (governed by your active Moodle core version requirements)  
+> * **[Moodle Plugins Directory Listing](https://moodle.org/plugins/mod_videotime):** Check for updates or release notes on the Moodle Plugins Directory.
 
-1. Download Video Time from <https://moodle.org/plugins/pluginversions.php?plugin=mod_videotime>
-2. Login to your Moodle site as an admin and go to Administration > Site administration > Plugins > Install plugins.
-3. Upload the ZIP file. You should only be prompted to add extra details (in the Show more section) if the plugin is not automatically detected.
-4. If your target directory is not writeable, you will see a warning message.
-5. Check the plugin validation report
+## **🧩 Plugin Architecture & Extensions**
 
-#### Option 3: Install manually on server
-1. Download Video Time from <https://moodle.org/plugins/pluginversions.php?plugin=mod_videotime>
-2. Upload or copy it to your Moodle server.
-Unzip it in the `/mod` directory.
-3. In your Moodle site (as admin) go to Settings > Site administration > Notifications (you should, for most plugin types, get a message saying the plugin is installed).
+This package contains the core standalone free activity module (mod\_videotime), which serves as the foundational dependency for the wider Video Time ecosystem.  
+Optional commercial extensions can be deployed alongside this module to unlock advanced capabilities:
 
-For more detailed info, visit <https://docs.moodle.org/35/en/Installing_plugins>
+> * **Video Time Pro:** Advanced video tracking telemetry, resume playback, viewing percentage grade sync, and interactive features.  
+> * **Video Time Premium:** Deep API integration connecting Moodle directly to your Vimeo account, enabling teachers to select media natively through an integrated repository without copying embed URLs.  
+> * **Video Time Filter (filter\_videotime):** Automatically embeds video instances via shortcodes within text areas.  
+> * **Video Time Repository (repository\_videotime):** Integrates directly into the Moodle File Picker for seamless media selection.
 
-## License ##
+## **📦 Installation**
 
-2021 bdecent gmbh <https://bdecent.de>
+### **Option 1: Git (Recommended for Developers)**
 
-This program is free software: you can redistribute it and/or modify it under
-the terms of the GNU General Public License as published by the Free Software
-Foundation, either version 3 of the License, or (at your option) any later
-version.
+1\. Navigate to your Moodle root directory:  
+`cd /path/to/your/moodle`  
+2\. Clone this repository into the mod/videotime directory:  
+`git clone git@github.com:bdecentgmbh/moodle-mod_videotime.git mod/videotime`
 
-This program is distributed in the hope that it will be useful, but WITHOUT ANY
-WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
-PARTICULAR PURPOSE.  See the GNU General Public License for more details.
+### **Option 2: ZIP Package Installation**
 
-You should have received a copy of the GNU General Public License along with
-this program.  If not, see <http://www.gnu.org/licenses/>.
+1\. Download the plugin ZIP package from [bdecent.de](https://bdecent.de/video-time/).  
+2\. Either upload it via the Moodle Web UI (**Site administration ➜ Plugins ➜ Install plugins**) or manually extract it into your server's mod/ directory ensuring the folder is named exactly videotime (resulting path: \[moodle-root\]/mod/videotime).
 
-## Changes
+### **Complete the Installation**
 
-#### v1.0 (2019-07-12)
-* Add view percent grade sync (pro only)
+After applying either installation method, go to **Site administration ➜ Notifications** (or run php admin/cli/upgrade.php via command line) to run the database upgrades and finalize the setup.
 
-#### v0.5
-* Initial release
+## **🐛 Issues & Support**
+
+If you encounter bugs, technical issues, or have feature requests please refer to [our support](https://bdecent.de/support/).
+
+
+
+## **🔒 Privacy & GDPR Compliance**
+
+Video Time complies with Moodle's native **Privacy API** (null\_provider / standard privacy implementation). Student playback states and basic activity completion metrics are stored locally within Moodle's database context to support standard course tracking and compliance workflows.
+
+## **📄 License & Attribution**
+
+This program is free software: you can redistribute it and/or modify it under the terms of the **GNU General Public License** as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
+
+> * **Copyright:** © bdecent GmbH  
+> * **Website:** [bdecent.de](https://bdecent.de)
